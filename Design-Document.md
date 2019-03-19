@@ -1,5 +1,6 @@
 # Web Based DMBC – Design Document
 Jared Cara, Vincent Acuesta, Genevieve Johnson, Taylor Miller-Ensminger
+
 Dr. Putonti, Dr. Dong
 ## Overview
 In the DMBC tool, developed by developed by Gao, Lin, and Dong a Bayes classifier is utilized to model microbial compositions using Dirichlet-multinomial distributions. This classifier shows great accuracy in classification and prediction in the context of identification of human disease. Prior machine learning implementations exist, including DMM models and random forest models, however they do not match the accuracy of the DMBC approach. Accessing this tool currently is free as a GitHub repository and the user to implement this tool using R for their own data sets. In order to make this tool more accessible, this project will make the tool available as a Python Flask web tool.
